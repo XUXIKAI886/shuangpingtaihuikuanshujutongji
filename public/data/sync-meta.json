@@ -1,6 +1,6 @@
 {
   "mode": "mixed-by-source",
-  "updatedAt": "2026-11-30T01:22:07.296Z",
+  "updatedAt": "2026-12-01T01:08:39.204Z",
   "sourceRoot": "F:\\claude-code\\饿了么美团回款数据统计系统\\excel-input",
   "outputRoot": "F:\\claude-code\\饿了么美团回款数据统计系统\\public\\data",
   "items": [
@@ -21,13 +21,13 @@
     {
       "type": "elmCycle",
       "label": "饿了么代运营回款",
-      "sourceFile": "F:\\claude-code\\饿了么美团回款数据统计系统\\excel-input\\2\\20261029_20261129周期账单.xlsx",
+      "sourceFile": "F:\\claude-code\\饿了么美团回款数据统计系统\\excel-input\\2\\20261030_20261130周期账单.xlsx",
       "outputFile": "elmCycleData.json",
       "legacyOutputFile": "cycle-daily-stats.json",
-      "beforeDayCount": 418,
-      "appendedDayCount": 3,
-      "afterDayCount": 421,
-      "recordCount": 7328,
+      "beforeDayCount": 421,
+      "appendedDayCount": 1,
+      "afterDayCount": 422,
+      "recordCount": 7301,
       "mergeMode": "replace-existing-by-date",
       "replacedDayCount": 1,
       "skipped": false
@@ -35,15 +35,15 @@
     {
       "type": "meituan",
       "label": "美团代运营回款",
-      "sourceFile": "F:\\claude-code\\饿了么美团回款数据统计系统\\excel-input\\3\\[2238+代运营账单明细表20261029-20261129+下载日期_20261130].xls",
+      "sourceFile": "F:\\claude-code\\饿了么美团回款数据统计系统\\excel-input\\3\\[2238+代运营账单明细表20261030-20261130+下载日期_20261201].xls",
       "outputFile": "meituanData.json",
       "legacyOutputFile": "meituan-daily-stats.json",
-      "beforeDayCount": 660,
-      "appendedDayCount": 3,
-      "afterDayCount": 663,
-      "recordCount": 25614,
+      "beforeDayCount": 663,
+      "appendedDayCount": 1,
+      "afterDayCount": 664,
+      "recordCount": 25765,
       "mergeMode": "replace-existing-by-date",
-      "replacedDayCount": 18,
+      "replacedDayCount": 12,
       "skipped": false
     },
     {
