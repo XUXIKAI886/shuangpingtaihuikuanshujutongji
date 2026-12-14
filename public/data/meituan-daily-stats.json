@@ -3251,7 +3251,7 @@
   },
   {
     "date": "2026-11-16",
-    "totalAmount": 2639.1500000000024,
+    "totalAmount": 2639.150000000002,
     "shopCount": 396
   },
   {
@@ -3261,7 +3261,7 @@
   },
   {
     "date": "2026-11-18",
-    "totalAmount": 2780.5599999999963,
+    "totalAmount": 2780.56,
     "shopCount": 396
   },
   {
@@ -3271,17 +3271,17 @@
   },
   {
     "date": "2026-11-20",
-    "totalAmount": 2992.4700000000007,
+    "totalAmount": 2992.4700000000016,
     "shopCount": 414
   },
   {
     "date": "2026-11-21",
-    "totalAmount": 3299.9000000000024,
+    "totalAmount": 3299.8999999999996,
     "shopCount": 438
   },
   {
     "date": "2026-11-22",
-    "totalAmount": 3211.330000000001,
+    "totalAmount": 3211.3299999999995,
     "shopCount": 412
   },
   {
@@ -3296,7 +3296,7 @@
   },
   {
     "date": "2026-11-25",
-    "totalAmount": 2500.1600000000017,
+    "totalAmount": 2500.159999999999,
     "shopCount": 407
   },
   {
@@ -3306,7 +3306,7 @@
   },
   {
     "date": "2026-11-27",
-    "totalAmount": 3107.100000000002,
+    "totalAmount": 3107.0999999999976,
     "shopCount": 450
   },
   {
@@ -3316,7 +3316,7 @@
   },
   {
     "date": "2026-11-29",
-    "totalAmount": 3446.8899999999967,
+    "totalAmount": 3446.889999999999,
     "shopCount": 439
   },
   {
@@ -3351,17 +3351,17 @@
   },
   {
     "date": "2026-12-06",
-    "totalAmount": 3614.1700000000014,
+    "totalAmount": 3614.1700000000005,
     "shopCount": 478
   },
   {
     "date": "2026-12-07",
-    "totalAmount": 3223.6100000000015,
+    "totalAmount": 3223.61,
     "shopCount": 446
   },
   {
     "date": "2026-12-08",
-    "totalAmount": 3224.11,
+    "totalAmount": 3224.1099999999983,
     "shopCount": 428
   },
   {
@@ -3373,5 +3373,15 @@
     "date": "2026-12-10",
     "totalAmount": 3266.7299999999987,
     "shopCount": 456
+  },
+  {
+    "date": "2026-12-11",
+    "totalAmount": 3601.4799999999987,
+    "shopCount": 453
+  },
+  {
+    "date": "2026-12-12",
+    "totalAmount": 3834.3099999999977,
+    "shopCount": 458
   }
 ]
