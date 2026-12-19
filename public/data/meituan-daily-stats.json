@@ -3261,7 +3261,7 @@
   },
   {
     "date": "2026-11-18",
-    "totalAmount": 2780.5599999999963,
+    "totalAmount": 2780.56,
     "shopCount": 396
   },
   {
@@ -3276,12 +3276,12 @@
   },
   {
     "date": "2026-11-21",
-    "totalAmount": 3299.9000000000024,
+    "totalAmount": 3299.8999999999996,
     "shopCount": 438
   },
   {
     "date": "2026-11-22",
-    "totalAmount": 3211.3299999999995,
+    "totalAmount": 3211.330000000001,
     "shopCount": 412
   },
   {
@@ -3296,7 +3296,7 @@
   },
   {
     "date": "2026-11-25",
-    "totalAmount": 2500.1600000000017,
+    "totalAmount": 2500.159999999999,
     "shopCount": 407
   },
   {
@@ -3316,7 +3316,7 @@
   },
   {
     "date": "2026-11-29",
-    "totalAmount": 3446.8899999999967,
+    "totalAmount": 3446.889999999999,
     "shopCount": 439
   },
   {
@@ -3326,12 +3326,12 @@
   },
   {
     "date": "2026-12-01",
-    "totalAmount": 2842.4900000000016,
+    "totalAmount": 2842.49,
     "shopCount": 434
   },
   {
     "date": "2026-12-02",
-    "totalAmount": 3002.969999999997,
+    "totalAmount": 3002.969999999996,
     "shopCount": 432
   },
   {
@@ -3346,7 +3346,7 @@
   },
   {
     "date": "2026-12-05",
-    "totalAmount": 3826.27,
+    "totalAmount": 3826.2699999999995,
     "shopCount": 484
   },
   {
@@ -3361,37 +3361,37 @@
   },
   {
     "date": "2026-12-08",
-    "totalAmount": 3224.11,
+    "totalAmount": 3224.1099999999983,
     "shopCount": 428
   },
   {
     "date": "2026-12-09",
-    "totalAmount": 3342.579999999998,
+    "totalAmount": 3342.580000000001,
     "shopCount": 454
   },
   {
     "date": "2026-12-10",
-    "totalAmount": 3266.730000000008,
+    "totalAmount": 3266.7299999999987,
     "shopCount": 456
   },
   {
     "date": "2026-12-11",
-    "totalAmount": 3601.479999999994,
+    "totalAmount": 3601.4799999999987,
     "shopCount": 453
   },
   {
     "date": "2026-12-12",
-    "totalAmount": 3834.309999999995,
+    "totalAmount": 3834.3099999999977,
     "shopCount": 458
   },
   {
     "date": "2026-12-13",
-    "totalAmount": 4204.629999999992,
+    "totalAmount": 4204.629999999995,
     "shopCount": 476
   },
   {
     "date": "2026-12-14",
-    "totalAmount": 3373.7999999999993,
+    "totalAmount": 3373.7999999999975,
     "shopCount": 460
   },
   {
@@ -3403,5 +3403,10 @@
     "date": "2026-12-16",
     "totalAmount": 3254.5099999999993,
     "shopCount": 437
+  },
+  {
+    "date": "2026-12-17",
+    "totalAmount": 3116.839999999998,
+    "shopCount": 450
   }
 ]
