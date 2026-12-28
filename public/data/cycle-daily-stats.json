@@ -2226,12 +2226,22 @@
   },
   {
     "date": "2026-12-24",
-    "totalAmount": 1353.91,
+    "totalAmount": 1354.44,
     "shopCount": 216
   },
   {
     "date": "2026-12-25",
-    "totalAmount": 1330.170000000001,
-    "shopCount": 227
+    "totalAmount": 1380.1300000000008,
+    "shopCount": 229
+  },
+  {
+    "date": "2026-12-26",
+    "totalAmount": 1610.3500000000001,
+    "shopCount": 233
+  },
+  {
+    "date": "2026-12-27",
+    "totalAmount": 1623.160000000001,
+    "shopCount": 244
   }
 ]
